@@ -1,0 +1,92 @@
+[
+  {
+    "item_key": "frame-ssr-01",
+    "name": "龍神",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-01.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-01-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "金色の目・水色の宝玉・雲"
+  },
+  {
+    "item_key": "frame-ssr-02",
+    "name": "ドラゴン",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-02.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-02-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "橙赤の目・黒煙"
+  },
+  {
+    "item_key": "frame-ssr-03",
+    "name": "フェニックス",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-03.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-03-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "橙金の目・炎"
+  },
+  {
+    "item_key": "frame-ssr-04",
+    "name": "ペガサス",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-04.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-04-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "青白い目・雲と風"
+  },
+  {
+    "item_key": "frame-ssr-05",
+    "name": "グリフォン",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-05.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-05-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "黄金の目・外周の光"
+  },
+  {
+    "item_key": "frame-ssr-06",
+    "name": "ケルベロス",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-06.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-06-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "赤橙の3つの目・煙"
+  },
+  {
+    "item_key": "frame-ssr-07",
+    "name": "ユニコーン",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-07.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-07-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "淡紫の目・角の光"
+  },
+  {
+    "item_key": "frame-ssr-08",
+    "name": "ヒュドラ",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-08.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-08-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "黄緑の9つの目・毒霧"
+  },
+  {
+    "item_key": "frame-ssr-09",
+    "name": "フェンリル",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-09.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-09-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "水色の目・冷気"
+  },
+  {
+    "item_key": "frame-ssr-10",
+    "name": "死神",
+    "static_asset_path": "gacha-v2/frames/frame-ssr-10.svg",
+    "animated_asset_path": "gacha-v2/frames/frame-ssr-10-animated.svg",
+    "scale": 1.0,
+    "avatar_inset_percent": 20,
+    "motion": "黒い眼窩は維持・鎌の光・黒煙"
+  }
+]

@@ -1,0 +1,263 @@
+[
+  {
+    "item_key": "christmas-frame-r-01",
+    "name": "サンタ帽",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-r-01.svg",
+    "rarity": "R",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-r-02",
+    "name": "トナカイの角",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-r-02.svg",
+    "rarity": "R",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-r-03",
+    "name": "ベル",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-r-03.svg",
+    "rarity": "R",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-r-04",
+    "name": "靴下",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-r-04.svg",
+    "rarity": "R",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-r-05",
+    "name": "プレゼント",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-r-05.svg",
+    "rarity": "R",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-r-06",
+    "name": "ジンジャーブレッド",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-r-06.svg",
+    "rarity": "R",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-sr-01",
+    "name": "キャンディケイン",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-sr-01.svg",
+    "rarity": "SR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-sr-02",
+    "name": "イルミネーション",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-sr-02.svg",
+    "rarity": "SR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-sr-03",
+    "name": "柊",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-sr-03.svg",
+    "rarity": "SR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-sr-04",
+    "name": "オーナメント",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-sr-04.svg",
+    "rarity": "SR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-sr-05",
+    "name": "雪の結晶",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-sr-05.svg",
+    "rarity": "SR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-sr-06",
+    "name": "星降る聖夜",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-sr-06.svg",
+    "rarity": "SR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-ssr-01",
+    "name": "クリスマスリース",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-ssr-01.svg",
+    "rarity": "SSR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-ssr-02",
+    "name": "スノードーム",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-ssr-02.svg",
+    "rarity": "SSR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-ssr-03",
+    "name": "聖樹",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-ssr-03.svg",
+    "rarity": "SSR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-ssr-04",
+    "name": "ポインセチア",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-ssr-04.svg",
+    "rarity": "SSR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-frame-ur-01",
+    "name": "聖夜の奇跡",
+    "category": "frame",
+    "asset_path": "gacha-v2/christmas/christmas-frame-ur-01.svg",
+    "rarity": "UR",
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-01",
+    "name": "聖夜のツリー",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-01.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-02",
+    "name": "雪降る聖夜",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-02.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-03",
+    "name": "聖夜の贈り物",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-03.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-04",
+    "name": "冬のイルミネーション",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-04.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-05",
+    "name": "暖炉のある部屋",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-05.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-06",
+    "name": "雪の街並み",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-06.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-07",
+    "name": "お菓子のクリスマス",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-07.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-08",
+    "name": "星降る聖夜",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-08.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-09",
+    "name": "クリスマスタータン",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-09.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-10",
+    "name": "オーナメントの箱",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-10.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-11",
+    "name": "キャンドルナイト",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-11.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  },
+  {
+    "item_key": "christmas-namecard-12",
+    "name": "聖夜の包装紙",
+    "category": "header",
+    "asset_path": "gacha-v2/christmas/christmas-namecard-12.svg",
+    "rarity": null,
+    "series": "クリスマス",
+    "is_initial": false
+  }
+]

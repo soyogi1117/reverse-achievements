@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="120" height="120"><defs><linearGradient id="feather" x1="0" y1="0" x2=".8" y2="1"><stop stop-color="#fff"/><stop offset=".6" stop-color="#f3f3fa"/><stop offset="1" stop-color="#cbd0e1"/></linearGradient><clipPath id="outside"><path clip-rule="evenodd" d="M0 0H120V120H0Z M23 60a37 37 0 1 0 74 0a37 37 0 1 0 -74 0Z"/></clipPath></defs><g clip-path="url(#outside)" stroke-linejoin="round"><path d="M33 65 C24 49 15 44 4 30 C1 27 1 35 3 43 C5 49 9 54 14 58 C7 55 3 52 2 54 C0 59 7 67 14 69 C7 68 5 70 8 74 Q12 80 22 78 Q18 84 23 84 Q32 84 38 70Z" fill="url(#feather)" stroke="#a8abc0" stroke-width="1.1"/>
+<path d="M32 63 C21 54 10 44 4 30 C2 40 9 54 22 61 Q27 65 32 63Z" fill="#fafaff" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M32 67 Q16 64 3 46 Q4 59 17 66 Q26 72 32 67Z" fill="#f0f1f8" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M34 70 Q17 73 3 58 Q5 69 18 73 Q26 77 34 70Z" fill="#e6e9f4" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M36 71 Q25 82 10 72 Q13 81 24 80 Q32 78 36 71Z" fill="#f4f4fa" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M35 65 Q29 48 19 47 Q14 47 18 55 Q12 51 13 57 Q15 63 23 66 Q17 65 19 70 Q24 75 33 70Z" fill="url(#feather)" stroke="#a8abc0" stroke-width=".8"/>
+<path d="M19 51Q24 59 29 61M16 59Q23 65 29 66M21 70Q26 72 30 69" fill="none" stroke="#bdc3d5" stroke-width=".8" stroke-linecap="round"/><g transform="translate(120 0) scale(-1 1)"><path d="M33 65 C24 49 15 44 4 30 C1 27 1 35 3 43 C5 49 9 54 14 58 C7 55 3 52 2 54 C0 59 7 67 14 69 C7 68 5 70 8 74 Q12 80 22 78 Q18 84 23 84 Q32 84 38 70Z" fill="url(#feather)" stroke="#a8abc0" stroke-width="1.1"/>
+<path d="M32 63 C21 54 10 44 4 30 C2 40 9 54 22 61 Q27 65 32 63Z" fill="#fafaff" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M32 67 Q16 64 3 46 Q4 59 17 66 Q26 72 32 67Z" fill="#f0f1f8" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M34 70 Q17 73 3 58 Q5 69 18 73 Q26 77 34 70Z" fill="#e6e9f4" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M36 71 Q25 82 10 72 Q13 81 24 80 Q32 78 36 71Z" fill="#f4f4fa" stroke="#b2b6cc" stroke-width=".8"/>
+<path d="M35 65 Q29 48 19 47 Q14 47 18 55 Q12 51 13 57 Q15 63 23 66 Q17 65 19 70 Q24 75 33 70Z" fill="url(#feather)" stroke="#a8abc0" stroke-width=".8"/>
+<path d="M19 51Q24 59 29 61M16 59Q23 65 29 66M21 70Q26 72 30 69" fill="none" stroke="#bdc3d5" stroke-width=".8" stroke-linecap="round"/></g></g></svg>
